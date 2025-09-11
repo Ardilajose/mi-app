@@ -10,7 +10,7 @@ body {
   max-width: 500px;
   margin: 40px auto;
   padding: 20px;
-  background-color: #ffffff;
+  background-color: #222222;
   border-radius: 10px;
   box-shadow: 0 4px 8px rgba(255, 254, 254, 0.1);
 }
@@ -28,6 +28,7 @@ form {
 label {
   margin-top: 10px;
   font-weight: bold;
+  color: #ffffff;
 }
 
 input, select {
